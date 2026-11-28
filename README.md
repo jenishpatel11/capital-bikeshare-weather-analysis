@@ -1,4 +1,4 @@
-# Capital Bikeshare & Weather Analysis(Done By Jenish Patel) 
+# Capital Bikeshare & Weather Analysis 
 
 I live in Fairfax, VA, and I wanted to work with data from my own area. Capital Bikeshare publishes every trip taken in DC and Northern Virginia, so I used that to answer a simple question:
 
